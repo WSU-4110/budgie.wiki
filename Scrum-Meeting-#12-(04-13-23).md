@@ -1,5 +1,5 @@
 ## Previous meetings completion
-* Finished authentication (Ahmed
+* Finished authentication (Ahmed)
   * User sign up
   * User login
   * Forget password
